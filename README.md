@@ -107,3 +107,9 @@ A: v1.0.3 起，每个用户当天第一次触发各自独立抽取并缓存自�
 
 **Q: 截图保存在哪里？**
 A: 不再写死路径，默认保存在系统临时目录（`tempfile.gettempdir()`）下的 `rngdle/` 文件夹，不会因宿主机缺少 `/AstrBot/data/temp` 而报错。
+
+## 许可证
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)（SPDX：`LicenseRef-MITNC-1.0`），详见 [`LICENSE`](LICENSE)。
